@@ -3,7 +3,7 @@ from typing import Annotated
 
 from fastapi import Depends, FastAPI
 
-from app.config.config import Settings
+from config.config import Settings
 
 
 app = FastAPI()
