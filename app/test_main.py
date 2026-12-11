@@ -7,7 +7,7 @@ client = TestClient(app)
 
 
 def get_settings_override():
-    return Settings(admin_email="testing_admin@example.com")
+    return Settings(admin_email="testing_admin@example.com", _env_file=None)
 
 
 app.dependency_overrides[get_settings] = get_settings_override
